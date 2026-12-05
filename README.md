@@ -1,6 +1,6 @@
 # Virtual Lab Kimia
 
-Landing page dan lima belas topik praktikum virtual (Lab Maya).
+Landing page dan enam belas topik praktikum virtual (Lab Maya).
 
 ## Struktur
 
@@ -21,6 +21,7 @@ Landing page dan lima belas topik praktikum virtual (Lab Maya).
 - `hukum-dasar-kimia/` : Media Pembelajaran dan Lab Maya Hukum Dasar Kimia (Lavoisier, Proust, Dalton, Gay-Lussac)
 - `hidrokarbon/` : Media Pembelajaran dan Lab Maya Hidrokarbon (struktur, tata nama IUPAC, isomer)
 - `makromolekul/` : Media Pembelajaran dan Lab Maya Makromolekul (uji Biuret, Fehling, Lugol, polimer, enzim)
+- `larutan-elektrolit/` : Media Pembelajaran dan Lab Maya Larutan Elektrolit dan Nonelektrolit (uji daya hantar, derajat ionisasi, fase zat)
 
 ## Menambah topik baru
 
