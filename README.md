@@ -1,6 +1,6 @@
 # Virtual Lab Kimia
 
-Landing page dan enam belas topik praktikum virtual (Lab Maya).
+Landing page dan tujuh belas topik praktikum virtual (Lab Maya).
 
 ## Struktur
 
@@ -22,6 +22,7 @@ Landing page dan enam belas topik praktikum virtual (Lab Maya).
 - `hidrokarbon/` : Media Pembelajaran dan Lab Maya Hidrokarbon (struktur, tata nama IUPAC, isomer)
 - `makromolekul/` : Media Pembelajaran dan Lab Maya Makromolekul (uji Biuret, Fehling, Lugol, polimer, enzim)
 - `larutan-elektrolit/` : Media Pembelajaran dan Lab Maya Larutan Elektrolit dan Nonelektrolit (uji daya hantar, derajat ionisasi, fase zat)
+- `redoks/` : Media Pembelajaran dan Lab Maya Reaksi Redoks dan Tata Nama Senyawa (biloks, penyetaraan, deret Volta, tata nama)
 
 ## Menambah topik baru
 
