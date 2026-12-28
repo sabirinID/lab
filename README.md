@@ -1,6 +1,6 @@
 # Virtual Lab Kimia
 
-Landing page dan delapan belas topik praktikum virtual (Lab Maya).
+Landing page dan sembilan belas topik praktikum virtual (Lab Maya).
 
 ## Struktur
 
@@ -24,6 +24,7 @@ Landing page dan delapan belas topik praktikum virtual (Lab Maya).
 - `larutan-elektrolit/` : Media Pembelajaran dan Lab Maya Larutan Elektrolit dan Nonelektrolit (uji daya hantar, derajat ionisasi, fase zat)
 - `redoks/` : Media Pembelajaran dan Lab Maya Reaksi Redoks dan Tata Nama Senyawa (biloks, penyetaraan, deret Volta, tata nama)
 - `minyak-bumi/` : Media Pembelajaran dan Lab Maya Minyak Bumi dan Energi (distilasi bertingkat, bilangan oktan, pembakaran)
+- `gugus-fungsi/` : Media Pembelajaran dan Lab Maya Gugus Fungsi Senyawa Karbon (penyusun molekul, isomer fungsi, uji Tollens dan Fehling)
 
 ## Menambah topik baru
 
